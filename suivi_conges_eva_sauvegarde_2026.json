@@ -1,0 +1,215 @@
+{
+  "leaves": [
+    {
+      "id": "leave_1786211895760_731",
+      "type": "rtt",
+      "startDate": "2026-07-24",
+      "endDate": "2026-07-28",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": "Anniv mamie corse"
+    },
+    {
+      "id": "leave_1786212175341_944",
+      "type": "cp",
+      "startDate": "2025-09-08",
+      "endDate": "2025-09-12",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212201233_298",
+      "type": "cp",
+      "startDate": "2025-11-10",
+      "endDate": "2025-11-10",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212248936_550",
+      "type": "cp",
+      "startDate": "2026-02-02",
+      "endDate": "2026-02-06",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212263707_71",
+      "type": "cp",
+      "startDate": "2026-03-30",
+      "endDate": "2026-03-30",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212275585_508",
+      "type": "cp",
+      "startDate": "2026-04-03",
+      "endDate": "2026-04-07",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212302498_485",
+      "type": "cp",
+      "startDate": "2026-05-04",
+      "endDate": "2026-05-08",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212745313_28",
+      "type": "rtt",
+      "startDate": "2025-07-11",
+      "endDate": "2025-07-11",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212766217_647",
+      "type": "rtt",
+      "startDate": "2025-08-22",
+      "endDate": "2025-08-22",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212783675_162",
+      "type": "rtt",
+      "startDate": "2025-10-10",
+      "endDate": "2025-10-10",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212798447_360",
+      "type": "rtt",
+      "startDate": "2025-12-29",
+      "endDate": "2025-12-31",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212814235_201",
+      "type": "rtt",
+      "startDate": "2026-05-22",
+      "endDate": "2026-05-22",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212845839_560",
+      "type": "rtt",
+      "startDate": "2026-01-02",
+      "endDate": "2026-01-02",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212904948_158",
+      "type": "rtt",
+      "startDate": "2026-10-16",
+      "endDate": "2026-10-19",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": "palerme"
+    },
+    {
+      "id": "leave_1786212941483_885",
+      "type": "cp_prev",
+      "startDate": "2026-08-26",
+      "endDate": "2026-08-31",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212958277_136",
+      "type": "cp_prev",
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-03",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786212971924_674",
+      "type": "cp",
+      "startDate": "2026-09-04",
+      "endDate": "2026-09-14",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": ""
+    },
+    {
+      "id": "leave_1786213213923_356",
+      "type": "maladie",
+      "startDate": "2026-06-05",
+      "endDate": "2026-06-12",
+      "startHalf": "full",
+      "endHalf": "full",
+      "status": "valide",
+      "comment": "cote felée"
+    }
+  ],
+  "balances": {
+    "2024": {
+      "cpAcquis": 0,
+      "rttAcquis": 0,
+      "recupAcquis": 0
+    },
+    "2025": {
+      "cpAcquis": 25,
+      "rttAcquis": 7.87,
+      "recupAcquis": 0
+    },
+    "2026": {
+      "cpAcquis": 25,
+      "rttAcquis": 10.87,
+      "recupAcquis": 0
+    },
+    "2027": {
+      "cpAcquis": 25,
+      "rttAcquis": 11,
+      "recupAcquis": 0
+    },
+    "2028": {
+      "cpAcquis": 25,
+      "rttAcquis": 10,
+      "recupAcquis": 0
+    }
+  },
+  "currentCampaign": "2026",
+  "includePlanned": true,
+  "version": "1.0",
+  "exportedAt": "2026-08-08T18:29:47.274Z"
+}
