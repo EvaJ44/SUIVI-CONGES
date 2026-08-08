@@ -16,79 +16,85 @@
     <style>
         /* Theme Transition & Color Variables */
         :root {
-            /* Light Theme (Default) - Apple-style Light Glassmorphism */
-            --bg-page: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 40%, #e0e7ff 75%, #fae8ff 100%);
-            --bg-card: rgba(255, 255, 255, 0.62);
-            --bg-card-hover: rgba(255, 255, 255, 0.85);
-            --border-color: rgba(99, 102, 241, 0.08);
-            --border-hover: rgba(99, 102, 241, 0.22);
-            --text-main: #0f172a;
-            --text-muted: #475569;
-            --text-dark: #64748b;
-            --shadow-main: 0 10px 30px -10px rgba(99, 102, 241, 0.12);
-            --day-weekend-bg: rgba(0, 0, 0, 0.035);
+            /* Light Theme (Default) - Apple-style Light Glassmorphism 2.0 */
+            --bg-page: #eef2f6;
+            --bg-card: rgba(255, 255, 255, 0.45);
+            --bg-card-hover: rgba(255, 255, 255, 0.7);
+            --border-color: rgba(255, 255, 255, 0.6);
+            --border-hover: rgba(255, 255, 255, 0.95);
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --text-dark: #94a3b8;
+            --shadow-main: 0 12px 40px -10px rgba(31, 38, 135, 0.05);
+            --glow-shadow: rgba(99, 102, 241, 0.15);
+            --glow-1: rgba(99, 102, 241, 0.12);
+            --glow-2: rgba(20, 184, 166, 0.1);
+            --day-weekend-bg: rgba(0, 0, 0, 0.025);
             --day-other-month-opacity: 0.35;
-            --input-bg: rgba(255, 255, 255, 0.9);
-            --btn-bg: rgba(255, 255, 255, 0.7);
-            --btn-hover: rgba(255, 255, 255, 0.95);
+            --input-bg: rgba(255, 255, 255, 0.75);
+            --btn-bg: rgba(255, 255, 255, 0.55);
+            --btn-hover: rgba(255, 255, 255, 0.9);
             
-            /* Leave Colors */
+            /* Leave Colors - Vibrant Bento Theme (Modern & Dynamic but Gentle) */
             --color-cp: #10b981;
-            --color-cp-bg: rgba(16, 185, 129, 0.12);
-            --color-cp-glow: rgba(16, 185, 129, 0.4);
+            --color-cp-bg: rgba(16, 185, 129, 0.1);
+            --color-cp-glow: rgba(16, 185, 129, 0.35);
             
-            --color-cp-prev: #059669;
-            --color-cp-prev-bg: rgba(5, 150, 105, 0.12);
-            --color-cp-prev-glow: rgba(5, 150, 105, 0.4);
+            --color-cp-prev: #0d9488;
+            --color-cp-prev-bg: rgba(13, 148, 136, 0.1);
+            --color-cp-prev-glow: rgba(13, 148, 136, 0.35);
             
             --color-rtt: #6366f1;
-            --color-rtt-bg: rgba(99, 102, 241, 0.12);
-            --color-rtt-glow: rgba(99, 102, 241, 0.4);
+            --color-rtt-bg: rgba(99, 102, 241, 0.1);
+            --color-rtt-glow: rgba(99, 102, 241, 0.35);
             
             --color-recup: #f59e0b;
-            --color-recup-bg: rgba(245, 158, 11, 0.12);
+            --color-recup-bg: rgba(245, 158, 11, 0.1);
             
             --color-maladie: #f43f5e;
-            --color-maladie-bg: rgba(244, 63, 94, 0.12);
+            --color-maladie-bg: rgba(244, 63, 94, 0.1);
             
             --color-exceptionnel: #06b6d4;
-            --color-exceptionnel-bg: rgba(6, 182, 212, 0.12);
+            --color-exceptionnel-bg: rgba(6, 182, 212, 0.1);
             
             --color-sans-solde: #64748b;
-            --color-sans-solde-bg: rgba(100, 116, 139, 0.12);
+            --color-sans-solde-bg: rgba(100, 116, 139, 0.1);
             
             --color-holiday: #db2777;
             --color-holiday-bg: rgba(219, 39, 119, 0.08);
             
-            --transition-speed: 0.28s;
+            --transition-speed: 0.3s;
         }
 
         /* Dark Theme Variables override */
         [data-theme="dark"] {
-            --bg-page: radial-gradient(circle at top left, #0f172a, #020617);
-            --bg-card: rgba(15, 23, 42, 0.55);
-            --bg-card-hover: rgba(30, 41, 59, 0.75);
-            --border-color: rgba(255, 255, 255, 0.08);
-            --border-hover: rgba(255, 255, 255, 0.18);
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --text-dark: #64748b;
-            --shadow-main: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
-            --day-weekend-bg: rgba(0, 0, 0, 0.25);
-            --day-other-month-opacity: 0.22;
-            --input-bg: rgba(15, 23, 42, 0.85);
-            --btn-bg: rgba(255, 255, 255, 0.05);
-            --btn-hover: rgba(255, 255, 255, 0.12);
+            --bg-page: #0f172a;
+            --bg-card: rgba(17, 24, 39, 0.45);
+            --bg-card-hover: rgba(31, 41, 55, 0.6);
+            --border-color: rgba(255, 255, 255, 0.05);
+            --border-hover: rgba(255, 255, 255, 0.12);
+            --text-main: #f9fafb;
+            --text-muted: #9ca3af;
+            --text-dark: #6b7280;
+            --shadow-main: 0 12px 40px -10px rgba(0, 0, 0, 0.5);
+            --glow-shadow: rgba(99, 102, 241, 0.3);
+            --glow-1: rgba(99, 102, 241, 0.22);
+            --glow-2: rgba(20, 184, 166, 0.18);
+            --day-weekend-bg: rgba(255, 255, 255, 0.02);
+            --day-other-month-opacity: 0.2;
+            --input-bg: rgba(17, 24, 39, 0.6);
+            --btn-bg: rgba(255, 255, 255, 0.03);
+            --btn-hover: rgba(255, 255, 255, 0.08);
 
             --color-cp-bg: rgba(16, 185, 129, 0.18);
-            --color-cp-prev-bg: rgba(5, 150, 105, 0.18);
+            --color-cp-prev-bg: rgba(13, 148, 136, 0.18);
             --color-rtt-bg: rgba(99, 102, 241, 0.18);
             --color-recup-bg: rgba(245, 158, 11, 0.18);
             --color-maladie-bg: rgba(244, 63, 94, 0.18);
             --color-exceptionnel-bg: rgba(6, 182, 212, 0.18);
             --color-sans-solde-bg: rgba(100, 116, 139, 0.18);
             --color-holiday: #f472b6;
-            --color-holiday-bg: rgba(244, 114, 182, 0.1);
+            --color-holiday-bg: rgba(244, 114, 182, 0.10);
         }
 
         /* Reset & Base Styles */
@@ -101,40 +107,53 @@
         }
 
         body {
-            background: var(--bg-page);
+            background-color: var(--bg-page);
+            background-image: 
+                radial-gradient(at 0% 0%, var(--glow-1) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, var(--glow-2) 0px, transparent 50%);
+            background-attachment: fixed;
             color: var(--text-main);
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             overflow-x: hidden;
             padding-bottom: 2rem;
-            transition: background 0.4s ease, color 0.3s ease;
+            transition: background var(--transition-speed) ease, color var(--transition-speed) ease;
         }
 
-        /* Glassmorphism utility card */
+        /* Glassmorphism Bento Card Utility */
         .glass-card {
             background: var(--bg-card);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
             border: 1px solid var(--border-color);
-            border-radius: 18px;
+            border-radius: 24px;
             box-shadow: var(--shadow-main);
             transition: border-color var(--transition-speed), transform var(--transition-speed), background-color var(--transition-speed), box-shadow var(--transition-speed);
         }
 
         .glass-card:hover {
             border-color: var(--border-hover);
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px -5px var(--glow-shadow);
         }
 
-        /* Header styling */
+        /* Header styling as a Bento top-bar */
         header {
-            width: 100%;
+            width: auto;
             max-width: 1400px;
-            margin: 1.5rem auto 0 auto;
-            padding: 0 1.5rem;
+            margin: 1.5rem 1.5rem 0 1.5rem;
+            padding: 1rem 1.5rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            border-radius: 24px;
+            background: var(--bg-card);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-main);
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), box-shadow var(--transition-speed);
         }
 
         .logo-area {
@@ -157,7 +176,7 @@
         }
 
         .logo-title {
-            font-size: 1.5rem;
+            font-size: 1.4rem;
             font-weight: 800;
             background: linear-gradient(135deg, var(--text-main) 30%, var(--text-muted) 100%);
             -webkit-background-clip: text;
@@ -165,7 +184,7 @@
             letter-spacing: -0.5px;
         }
 
-        /* Top control panel buttons & settings */
+        /* Controls Panel */
         .controls-area {
             display: flex;
             align-items: center;
@@ -176,8 +195,8 @@
             background: var(--input-bg);
             border: 1px solid var(--border-color);
             color: var(--text-main);
-            padding: 0.6rem 1rem;
-            border-radius: 10px;
+            padding: 0.75rem 1.1rem;
+            border-radius: 14px;
             font-size: 0.9rem;
             outline: none;
             transition: border-color var(--transition-speed), box-shadow var(--transition-speed), background-color var(--transition-speed);
@@ -185,23 +204,24 @@
 
         select:focus, input:focus, textarea:focus {
             border-color: var(--color-rtt);
-            box-shadow: 0 0 10px rgba(99, 102, 241, 0.2);
+            box-shadow: 0 0 12px rgba(99, 102, 241, 0.25);
         }
 
         select {
             cursor: pointer;
-            padding-right: 2rem;
+            padding-right: 2.2rem;
             appearance: none;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23475569' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b' stroke-width='2.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
             background-repeat: no-repeat;
-            background-position: right 0.75rem center;
-            background-size: 1rem;
+            background-position: right 0.85rem center;
+            background-size: 0.95rem;
         }
         
         [data-theme="dark"] select {
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2394a3b8' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2394a3b8' stroke-width='2.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
         }
 
+        /* Buttons */
         .btn {
             display: inline-flex;
             align-items: center;
@@ -210,18 +230,18 @@
             background: var(--btn-bg);
             border: 1px solid var(--border-color);
             color: var(--text-main);
-            padding: 0.6rem 1.2rem;
-            border-radius: 10px;
+            padding: 0.7rem 1.35rem;
+            border-radius: 14px;
             font-weight: 600;
             font-size: 0.9rem;
             cursor: pointer;
-            transition: background var(--transition-speed), border-color var(--transition-speed), transform 0.1s, box-shadow var(--transition-speed);
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), transform 0.1s, box-shadow var(--transition-speed);
         }
 
         .btn:hover {
             background: var(--btn-hover);
             border-color: var(--border-hover);
-            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.06);
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.08);
         }
 
         .btn:active {
@@ -232,28 +252,33 @@
             background: linear-gradient(135deg, var(--color-rtt), #4f46e5);
             border: none;
             color: #ffffff;
-            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.2);
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.25);
         }
 
         .btn-primary:hover {
             background: linear-gradient(135deg, #7c3aed, var(--color-rtt));
-            box-shadow: 0 4px 20px rgba(99, 102, 241, 0.35);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.97) translateY(0);
         }
 
         .btn-danger {
-            background: rgba(244, 63, 94, 0.1);
-            border: 1px solid rgba(244, 63, 94, 0.2);
-            color: #e11d48;
+            background: rgba(239, 68, 68, 0.08);
+            border: 1px solid rgba(239, 68, 68, 0.15);
+            color: #ef4444;
         }
         
         [data-theme="dark"] .btn-danger {
-            color: #fda4af;
-            background: rgba(244, 63, 94, 0.15);
+            color: #fca5a5;
+            background: rgba(239, 68, 68, 0.15);
         }
 
         .btn-danger:hover {
-            background: rgba(244, 63, 94, 0.2);
-            border-color: rgba(244, 63, 94, 0.4);
+            background: rgba(239, 68, 68, 0.18);
+            border-color: rgba(239, 68, 68, 0.35);
         }
 
         /* Sun / Moon Switch Button */
@@ -261,20 +286,24 @@
             background: var(--btn-bg);
             border: 1px solid var(--border-color);
             color: var(--text-main);
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
+            width: 42px;
+            height: 42px;
+            border-radius: 14px;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            transition: background var(--transition-speed), border-color var(--transition-speed), transform 0.1s;
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), transform 0.15s;
         }
 
         .btn-theme-toggle:hover {
             background: var(--btn-hover);
             border-color: var(--border-hover);
-            transform: translateY(-2px);
+            transform: translateY(-2px) scale(1.05);
+        }
+
+        .btn-theme-toggle:active {
+            transform: scale(0.95);
         }
 
         .btn-theme-toggle svg {
@@ -294,7 +323,7 @@
             margin: 1.5rem auto 0 auto;
             padding: 0 1.5rem;
             display: grid;
-            grid-template-columns: 360px 1fr;
+            grid-template-columns: 370px 1fr;
             gap: 1.5rem;
             align-items: start;
         }
@@ -312,42 +341,46 @@
 
         .sidebar-section-title {
             font-size: 1.1rem;
-            font-weight: 700;
+            font-weight: 800;
             margin-bottom: 1.25rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            letter-spacing: -0.2px;
         }
 
         /* Balance dashboard design with SVG Ring progress */
         .balance-container {
             display: flex;
             flex-direction: column;
-            gap: 1.25rem;
+            gap: 1.15rem;
         }
 
         .balance-card {
             display: flex;
             align-items: center;
             gap: 1.25rem;
-            padding: 1rem;
-            border-radius: 14px;
-            background: rgba(255, 255, 255, 0.2);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            transition: background var(--transition-speed), transform var(--transition-speed);
+            padding: 1.25rem;
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: background var(--transition-speed), border-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
         }
         
         [data-theme="dark"] .balance-card {
-            background: rgba(255, 255, 255, 0.015);
-            border: 1px solid rgba(255, 255, 255, 0.03);
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.04);
         }
 
         .balance-card:hover {
-            transform: translateX(4px);
-            background: rgba(255, 255, 255, 0.4);
+            transform: translateX(6px) scale(1.01);
+            background: rgba(255, 255, 255, 0.35);
+            border-color: rgba(255, 255, 255, 0.5);
+            box-shadow: 0 10px 25px -10px var(--glow-shadow);
         }
         [data-theme="dark"] .balance-card:hover {
-            background: rgba(255, 255, 255, 0.03);
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.1);
         }
 
         .balance-ring-wrapper {
@@ -367,17 +400,17 @@
 
         .balance-ring-bg {
             fill: none;
-            stroke: rgba(0, 0, 0, 0.04);
-            stroke-width: 8;
+            stroke: rgba(0, 0, 0, 0.03);
+            stroke-width: 6;
         }
         
         [data-theme="dark"] .balance-ring-bg {
-            stroke: rgba(255, 255, 255, 0.05);
+            stroke: rgba(255, 255, 255, 0.03);
         }
 
         .balance-ring-fill {
             fill: none;
-            stroke-width: 8;
+            stroke-width: 6;
             stroke-linecap: round;
             stroke-dasharray: 251.2;
             stroke-dashoffset: 251.2;
@@ -410,8 +443,8 @@
         }
 
         .balance-title {
-            font-weight: 700;
-            font-size: 1rem;
+            font-weight: 800;
+            font-size: 0.95rem;
             display: flex;
             align-items: center;
             gap: 0.5rem;
@@ -449,11 +482,11 @@
         }
 
         .substat-num {
-            font-weight: 700;
+            font-weight: 800;
             color: var(--text-main);
         }
 
-        /* Others category cards */
+        /* Others absences cards grid */
         .other-absences-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -461,16 +494,16 @@
         }
 
         .other-absence-card {
-            background: rgba(255, 255, 255, 0.2);
-            border: 1px solid rgba(0, 0, 0, 0.03);
-            border-radius: 12px;
-            padding: 0.75rem;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            padding: 1rem;
             display: flex;
             flex-direction: column;
-            gap: 0.25rem;
+            gap: 0.35rem;
             position: relative;
             overflow: hidden;
-            transition: transform var(--transition-speed), background var(--transition-speed);
+            transition: transform var(--transition-speed), background-color var(--transition-speed), border-color var(--transition-speed), box-shadow var(--transition-speed);
         }
         
         [data-theme="dark"] .other-absence-card {
@@ -479,12 +512,15 @@
         }
 
         .other-absence-card:hover {
-            transform: translateY(-2px);
-            background: rgba(255, 255, 255, 0.4);
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.35);
+            border-color: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 8px 20px -8px var(--glow-shadow);
         }
         
         [data-theme="dark"] .other-absence-card:hover {
             background: rgba(255, 255, 255, 0.035);
+            border-color: rgba(255, 255, 255, 0.08);
         }
 
         .other-absence-card::before {
@@ -495,16 +531,21 @@
             height: 100%;
             width: 4px;
             background: var(--card-border-color);
+            transition: width 0.3s ease;
+        }
+
+        .other-absence-card:hover::before {
+            width: 6px;
         }
 
         .other-absence-title {
             font-size: 0.75rem;
             color: var(--text-muted);
-            font-weight: 600;
+            font-weight: 700;
         }
 
         .other-absence-val {
-            font-size: 1.25rem;
+            font-size: 1.3rem;
             font-weight: 800;
         }
 
@@ -513,6 +554,7 @@
             display: flex;
             flex-direction: column;
             gap: 1.5rem;
+            border-radius: 24px;
         }
 
         /* View Toggle tabs */
@@ -520,40 +562,50 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 1rem 1.5rem;
+            padding: 1.25rem 1.5rem 0.25rem 1.5rem;
         }
 
         .view-switcher {
             display: flex;
-            background: rgba(0, 0, 0, 0.04);
+            background: rgba(0, 0, 0, 0.03);
             border: 1px solid var(--border-color);
-            padding: 4px;
-            border-radius: 12px;
+            padding: 5px;
+            border-radius: 14px;
+            backdrop-filter: blur(10px);
         }
         
         [data-theme="dark"] .view-switcher {
-            background: rgba(15, 23, 42, 0.5);
+            background: rgba(15, 23, 42, 0.4);
         }
 
         .view-tab {
             background: transparent;
             border: none;
             color: var(--text-muted);
-            padding: 0.5rem 1.25rem;
-            border-radius: 9px;
+            padding: 0.6rem 1.35rem;
+            border-radius: 10px;
             cursor: pointer;
             font-size: 0.85rem;
             font-weight: 600;
-            transition: color var(--transition-speed), background var(--transition-speed), box-shadow var(--transition-speed);
+            transition: color var(--transition-speed), background-color var(--transition-speed), box-shadow var(--transition-speed), transform var(--transition-speed);
             display: inline-flex;
             align-items: center;
-            gap: 0.4rem;
+            gap: 0.5rem;
+        }
+
+        .view-tab:hover {
+            color: var(--text-main);
+            background: rgba(255, 255, 255, 0.1);
         }
 
         .view-tab.active {
             background: var(--color-rtt);
             color: #ffffff;
-            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.35);
+        }
+        
+        .view-tab:active {
+            transform: scale(0.97);
         }
 
         /* Calendar Controls (Prev/Next/Title) */
@@ -564,16 +616,16 @@
         }
 
         .calendar-title {
-            font-size: 1.35rem;
+            font-size: 1.4rem;
             font-weight: 800;
             min-width: 180px;
             text-align: center;
-            letter-spacing: -0.2px;
+            letter-spacing: -0.5px;
         }
 
         .nav-arrow {
-            width: 36px;
-            height: 36px;
+            width: 38px;
+            height: 38px;
             border-radius: 50%;
             background: var(--btn-bg);
             border: 1px solid var(--border-color);
@@ -582,41 +634,41 @@
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            transition: background var(--transition-speed), border-color var(--transition-speed), transform 0.1s;
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), transform 0.15s;
         }
 
         .nav-arrow:hover {
             background: var(--btn-hover);
             border-color: var(--border-hover);
-            transform: scale(1.05);
+            transform: scale(1.08);
         }
 
         /* Calendar Grid */
         .calendar-wrapper {
-            padding: 1.5rem;
+            padding: 0 1.5rem 1.5rem 1.5rem;
         }
 
         .calendar-grid {
             display: grid;
             grid-template-columns: repeat(7, 1fr);
-            gap: 6px;
+            gap: 8px;
         }
 
         .weekday-header {
             text-align: center;
             color: var(--text-muted);
             font-size: 0.75rem;
-            font-weight: 700;
+            font-weight: 800;
             padding: 0.5rem 0;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 1.2px;
         }
 
         /* FadeIn Animations for Month View Changes */
         @keyframes calendarFadeIn {
             from {
                 opacity: 0;
-                transform: scale(0.985) translateY(4px);
+                transform: scale(0.99) translateY(4px);
             }
             to {
                 opacity: 1;
@@ -630,36 +682,36 @@
 
         /* Calendar Day Cell */
         .day-cell {
-            min-height: 98px;
-            border-radius: 12px;
-            background: rgba(255, 255, 255, 0.25);
-            border: 1px solid rgba(99, 102, 241, 0.12);
-            padding: 8px;
+            min-height: 102px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(99, 102, 241, 0.08);
+            padding: 10px;
             position: relative;
             cursor: pointer;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            transition: background var(--transition-speed), border-color var(--transition-speed), transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow var(--transition-speed);
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow var(--transition-speed);
             overflow: hidden;
         }
         
         [data-theme="dark"] .day-cell {
             background: rgba(255, 255, 255, 0.015);
-            border: 1px solid rgba(99, 102, 241, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.04);
         }
 
         .day-cell:not(.weekend):hover {
             border-color: var(--color-rtt);
             background: var(--bg-card-hover);
-            transform: translateY(-3px) scale(1.025);
-            box-shadow: 0 8px 25px -5px rgba(99, 102, 241, 0.3);
-            z-index: 5;
+            transform: scale(1.05) translateY(-4px);
+            box-shadow: 0 12px 30px -10px var(--glow-shadow);
+            z-index: 10;
         }
         
         [data-theme="dark"] .day-cell:not(.weekend):hover {
             border-color: #818cf8;
-            box-shadow: 0 8px 25px -5px rgba(99, 102, 241, 0.45);
+            box-shadow: 0 12px 30px -10px rgba(99, 102, 241, 0.4);
         }
 
         .day-cell.other-month {
@@ -695,20 +747,20 @@
         /* Holiday Tag */
         .day-holiday-label {
             position: absolute;
-            top: 8px;
-            right: 8px;
+            top: 10px;
+            right: 10px;
             font-size: 0.65rem;
             color: var(--color-holiday);
             background: var(--color-holiday-bg);
-            padding: 1px 5px;
-            border-radius: 4px;
-            border: 1px solid rgba(236, 72, 153, 0.15);
-            max-width: 60%;
+            padding: 2px 6px;
+            border-radius: 6px;
+            border: 1px solid rgba(236, 72, 153, 0.18);
+            max-width: 65%;
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
             z-index: 2;
-            font-weight: 600;
+            font-weight: 700;
         }
 
         /* Leave representation backgrounds */
@@ -719,9 +771,13 @@
             width: 100%;
             height: 100%;
             z-index: 1;
-            border-radius: 11px;
+            border-radius: 15px;
             pointer-events: none;
-            transition: opacity var(--transition-speed);
+            transition: opacity var(--transition-speed), transform 0.3s ease;
+        }
+
+        .day-cell:hover .leave-bg {
+            transform: scale(0.98);
         }
 
         .leave-full {
@@ -731,18 +787,18 @@
 
         .leave-morning {
             background: linear-gradient(90deg, var(--leave-color-bg) 50%, transparent 50%);
-            border-left: 2.5px solid var(--leave-color);
+            border-left: 3px solid var(--leave-color);
         }
 
         .leave-afternoon {
             background: linear-gradient(270deg, var(--leave-color-bg) 50%, transparent 50%);
-            border-right: 2.5px solid var(--leave-color);
+            border-right: 3px solid var(--leave-color);
         }
 
         .leave-both {
             background: linear-gradient(90deg, var(--leave-color-morning-bg) 50%, var(--leave-color-afternoon-bg) 50%);
-            border-left: 2.5px solid var(--leave-color-morning);
-            border-right: 2.5px solid var(--leave-color-afternoon);
+            border-left: 3px solid var(--leave-color-morning);
+            border-right: 3px solid var(--leave-color-afternoon);
         }
 
         /* Stripes for planified (pending validation) leaves */
@@ -768,28 +824,53 @@
             );
         }
 
+        /* Stripes for draft/simulated leaves */
+        .leave-status-draft {
+            background-image: repeating-linear-gradient(
+                45deg,
+                rgba(99, 102, 241, 0.15),
+                rgba(99, 102, 241, 0.15) 6px,
+                transparent 6px,
+                transparent 12px
+            ) !important;
+            border: 2px dashed var(--color-rtt) !important;
+            box-shadow: 0 0 10px rgba(99, 102, 241, 0.15) !important;
+            opacity: 0.9;
+        }
+        [data-theme="dark"] .leave-status-draft {
+            background-image: repeating-linear-gradient(
+                45deg,
+                rgba(129, 140, 248, 0.25),
+                rgba(129, 140, 248, 0.25) 6px,
+                transparent 6px,
+                transparent 12px
+            ) !important;
+            border-color: #818cf8 !important;
+        }
+
         .day-leave-text {
             font-size: 0.7rem;
             font-weight: 800;
             z-index: 2;
             color: var(--leave-text-color);
-            background: rgba(255, 255, 255, 0.75);
-            border: 1px solid rgba(0,0,0,0.02);
-            padding: 2px 6px;
-            border-radius: 6px;
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(0,0,0,0.03);
+            padding: 3px 8px;
+            border-radius: 8px;
             margin-top: auto;
             text-overflow: ellipsis;
             white-space: nowrap;
             overflow: hidden;
             display: flex;
             align-items: center;
-            gap: 3px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+            gap: 4px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+            transition: background-color var(--transition-speed), border-color var(--transition-speed);
         }
         
         [data-theme="dark"] .day-leave-text {
-            background: rgba(15, 23, 42, 0.6);
-            border-color: rgba(255,255,255,0.03);
+            background: rgba(15, 23, 42, 0.8);
+            border-color: rgba(255,255,255,0.06);
             box-shadow: none;
         }
 
@@ -806,21 +887,21 @@
             height: 6px;
         }
         ::-webkit-scrollbar-track {
-            background: rgba(0, 0, 0, 0.02);
+            background: rgba(0, 0, 0, 0.01);
             border-radius: 8px;
         }
         [data-theme="dark"] ::-webkit-scrollbar-track {
-            background: rgba(255, 255, 255, 0.01);
+            background: rgba(255, 255, 255, 0.005);
         }
         ::-webkit-scrollbar-thumb {
-            background: rgba(0, 0, 0, 0.1);
+            background: rgba(0, 0, 0, 0.08);
             border-radius: 8px;
         }
         [data-theme="dark"] ::-webkit-scrollbar-thumb {
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.08);
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: rgba(0, 0, 0, 0.2);
+            background: rgba(0, 0, 0, 0.15);
         }
 
         .timeline-list {
@@ -830,15 +911,15 @@
         }
 
         .timeline-item {
-            background: rgba(255, 255, 255, 0.3);
-            border: 1px solid rgba(0, 0, 0, 0.02);
-            border-radius: 12px;
-            padding: 0.75rem 1rem;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 16px;
+            padding: 0.85rem 1.1rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
             cursor: pointer;
-            transition: background var(--transition-speed), border-color var(--transition-speed), transform var(--transition-speed);
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
         }
         
         [data-theme="dark"] .timeline-item {
@@ -847,42 +928,64 @@
         }
 
         .timeline-item:hover {
-            background: rgba(255, 255, 255, 0.55);
-            border-color: var(--border-hover);
-            transform: translateX(2px);
+            background: rgba(255, 255, 255, 0.35);
+            border-color: rgba(255, 255, 255, 0.4);
+            transform: translateX(4px);
+            box-shadow: 0 4px 15px -5px var(--glow-shadow);
         }
         
         [data-theme="dark"] .timeline-item:hover {
             background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.08);
         }
 
         .timeline-item-left {
             display: flex;
             align-items: center;
-            gap: 0.75rem;
+            gap: 0.85rem;
         }
 
         .timeline-badge {
-            width: 10px;
-            height: 10px;
+            width: 12px;
+            height: 12px;
             border-radius: 50%;
             background: var(--badge-color);
-            box-shadow: 0 0 8px var(--badge-color);
+            box-shadow: 0 0 10px var(--badge-color);
+            position: relative;
+        }
+
+        .timeline-badge::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            border-radius: 50%;
+            border: 1px solid var(--badge-color);
+            opacity: 0.4;
+            animation: pulse-badge 2s infinite ease-out;
+        }
+
+        @keyframes pulse-badge {
+            0% { transform: scale(1); opacity: 0.6; }
+            100% { transform: scale(1.8); opacity: 0; }
         }
 
         .timeline-details {
             display: flex;
             flex-direction: column;
-            gap: 2px;
+            gap: 3px;
         }
 
         .timeline-dates {
             font-size: 0.85rem;
-            font-weight: 700;
+            font-weight: 800;
+            letter-spacing: -0.1px;
         }
 
         .timeline-type {
-            font-size: 0.7rem;
+            font-size: 0.72rem;
             color: var(--text-muted);
             display: flex;
             align-items: center;
@@ -890,11 +993,12 @@
         }
 
         .status-pill {
-            font-size: 0.6rem;
-            padding: 1px 5px;
-            border-radius: 4px;
-            font-weight: 600;
+            font-size: 0.62rem;
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-weight: 700;
         }
+        
         .status-pill.planned {
             background: rgba(0, 0, 0, 0.04);
             color: var(--text-muted);
@@ -905,7 +1009,7 @@
             border-color: rgba(255, 255, 255, 0.15);
         }
         .status-pill.approved {
-            background: rgba(16, 185, 129, 0.1);
+            background: rgba(16, 185, 129, 0.08);
             color: #10b981;
             border: 1px solid rgba(16, 185, 129, 0.15);
         }
@@ -923,7 +1027,7 @@
         .timeline-comment {
             font-size: 0.7rem;
             color: var(--text-muted);
-            opacity: 0.8;
+            opacity: 0.85;
             max-width: 180px;
             white-space: nowrap;
             overflow: hidden;
@@ -933,21 +1037,21 @@
         /* Year View Styling */
         .year-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
             gap: 1.25rem;
             padding: 1.5rem;
         }
 
         .mini-month {
-            background: rgba(255, 255, 255, 0.3);
-            border: 1px solid rgba(99, 102, 241, 0.12);
-            border-radius: 12px;
-            padding: 0.75rem;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(99, 102, 241, 0.08);
+            border-radius: 18px;
+            padding: 1rem;
             display: flex;
             flex-direction: column;
-            gap: 6px;
+            gap: 8px;
             cursor: pointer;
-            transition: transform var(--transition-speed), border-color var(--transition-speed), background var(--transition-speed), box-shadow var(--transition-speed);
+            transition: transform var(--transition-speed), border-color var(--transition-speed), background-color var(--transition-speed), box-shadow var(--transition-speed);
         }
         
         [data-theme="dark"] .mini-month {
@@ -956,25 +1060,25 @@
         }
 
         .mini-month:hover {
-            transform: scale(1.035) translateY(-2px);
+            transform: scale(1.05) translateY(-4px);
             border-color: var(--color-rtt);
-            background: rgba(255, 255, 255, 0.55);
-            box-shadow: 0 8px 20px -5px rgba(99, 102, 241, 0.25);
+            background: var(--bg-card-hover);
+            box-shadow: 0 10px 25px -8px var(--glow-shadow);
         }
         [data-theme="dark"] .mini-month:hover {
             border-color: #818cf8;
-            background: rgba(255, 255, 255, 0.035);
-            box-shadow: 0 8px 20px -5px rgba(99, 102, 241, 0.35);
+            box-shadow: 0 10px 25px -8px rgba(99, 102, 241, 0.4);
         }
 
         .mini-month-title {
-            font-size: 0.8rem;
+            font-size: 0.85rem;
             font-weight: 800;
             color: var(--text-main);
             text-align: center;
             text-transform: capitalize;
-            border-bottom: 1px solid rgba(0, 0, 0, 0.03);
-            padding-bottom: 4px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+            padding-bottom: 6px;
+            letter-spacing: -0.2px;
         }
         
         [data-theme="dark"] .mini-month-title {
@@ -988,7 +1092,7 @@
             text-align: center;
             font-size: 0.55rem;
             color: var(--text-dark);
-            font-weight: 700;
+            font-weight: 800;
         }
 
         .mini-days-grid {
@@ -999,9 +1103,10 @@
 
         .mini-day {
             aspect-ratio: 1;
-            border-radius: 3px;
+            border-radius: 4px;
             background: rgba(0, 0, 0, 0.04);
             position: relative;
+            transition: transform 0.2s ease;
         }
         
         [data-theme="dark"] .mini-day {
@@ -1026,7 +1131,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            border-radius: 3px;
+            border-radius: 4px;
         }
 
         /* Modals style */
@@ -1036,8 +1141,9 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(15, 23, 42, 0.35);
-            backdrop-filter: blur(10px);
+            background: rgba(15, 23, 42, 0.25);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             z-index: 100;
             display: flex;
             align-items: center;
@@ -1048,7 +1154,7 @@
         }
         
         [data-theme="dark"] .modal-overlay {
-            background: rgba(2, 6, 17, 0.75);
+            background: rgba(2, 6, 17, 0.7);
         }
 
         .modal-overlay.active {
@@ -1059,19 +1165,20 @@
         .modal-card {
             width: 100%;
             max-width: 480px;
-            padding: 1.75rem;
+            padding: 2rem;
             position: relative;
-            background: rgba(255, 255, 255, 0.85);
-            border-color: rgba(99, 102, 241, 0.15);
-            box-shadow: 0 20px 50px -15px rgba(99, 102, 241, 0.2);
-            transform: scale(0.9);
-            transition: transform var(--transition-speed) cubic-bezier(0.34, 1.56, 0.64, 1), background-color var(--transition-speed);
+            background: rgba(255, 255, 255, 0.75);
+            border-radius: 28px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 30px 60px -15px rgba(31, 38, 135, 0.15);
+            transform: scale(0.92);
+            transition: transform var(--transition-speed) cubic-bezier(0.34, 1.56, 0.64, 1), background-color var(--transition-speed), border-color var(--transition-speed);
         }
         
         [data-theme="dark"] .modal-card {
-            background: rgba(15, 23, 42, 0.85);
-            border-color: var(--border-color);
-            box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.7);
+            background: rgba(17, 24, 39, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.85);
         }
 
         .modal-overlay.active .modal-card {
@@ -1088,6 +1195,7 @@
         .modal-title {
             font-size: 1.25rem;
             font-weight: 800;
+            letter-spacing: -0.2px;
         }
 
         .modal-close {
@@ -1102,7 +1210,7 @@
             width: 32px;
             height: 32px;
             border-radius: 50%;
-            transition: background var(--transition-speed);
+            transition: background-color var(--transition-speed);
         }
 
         .modal-close:hover {
@@ -1136,8 +1244,8 @@
         .duration-preview {
             background: rgba(0, 0, 0, 0.02);
             border: 1px solid rgba(0, 0, 0, 0.04);
-            border-radius: 10px;
-            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            padding: 0.85rem 1.1rem;
             font-size: 0.85rem;
             color: var(--text-main);
             display: flex;
@@ -1188,7 +1296,7 @@
             width: 18px;
             height: 18px;
             border: 1.5px solid var(--text-dark);
-            border-radius: 4px;
+            border-radius: 6px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1229,15 +1337,15 @@
         .radio-label {
             display: block;
             text-align: center;
-            padding: 0.5rem;
+            padding: 0.6rem;
             background: rgba(0, 0, 0, 0.02);
             border: 1px solid var(--border-color);
-            border-radius: 8px;
+            border-radius: 10px;
             font-size: 0.8rem;
             font-weight: 700;
             color: var(--text-muted);
             cursor: pointer;
-            transition: background var(--transition-speed), border-color var(--transition-speed), color var(--transition-speed);
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), color var(--transition-speed);
         }
         
         [data-theme="dark"] .radio-label {
@@ -1261,10 +1369,10 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0.75rem;
+            padding: 0.85rem;
             background: rgba(0, 0, 0, 0.015);
             border: 1px solid rgba(0, 0, 0, 0.02);
-            border-radius: 10px;
+            border-radius: 12px;
         }
         
         [data-theme="dark"] .campaign-row {
@@ -1284,9 +1392,10 @@
         }
 
         .campaign-row-inputs input {
-            width: 60px;
+            width: 65px;
             text-align: center;
-            padding: 0.4rem;
+            padding: 0.5rem;
+            border-radius: 8px;
         }
 
         /* Toast notification */
@@ -1295,17 +1404,18 @@
             bottom: 2rem;
             right: 2rem;
             background: var(--bg-card);
-            backdrop-filter: blur(12px);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
             border: 1px solid var(--border-color);
             color: var(--text-main);
-            padding: 0.8rem 1.5rem;
-            border-radius: 12px;
+            padding: 1rem 1.75rem;
+            border-radius: 16px;
             font-size: 0.9rem;
             font-weight: 700;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            box-shadow: var(--shadow-main);
             z-index: 1000;
             transform: translateY(150%);
-            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
             display: flex;
             align-items: center;
             gap: 0.5rem;
@@ -1316,14 +1426,14 @@
         }
 
         .toast.error {
-            border-color: rgba(244, 63, 94, 0.3);
-            background: rgba(244, 63, 94, 0.05);
-            color: #e11d48;
+            border-color: rgba(239, 68, 68, 0.35);
+            background: rgba(239, 68, 68, 0.06);
+            color: #ef4444;
         }
 
         .toast.success {
-            border-color: rgba(16, 185, 129, 0.3);
-            background: rgba(16, 185, 129, 0.05);
+            border-color: rgba(16, 185, 129, 0.35);
+            background: rgba(16, 185, 129, 0.06);
             color: #059669;
         }
 
@@ -1346,21 +1456,22 @@
                 flex-direction: column;
                 gap: 1rem;
                 align-items: stretch;
+                margin: 1rem 1rem 0 1rem;
             }
             .controls-area {
                 flex-wrap: wrap;
                 justify-content: flex-end;
             }
             .day-cell {
-                min-height: 70px;
-                padding: 4px;
+                min-height: 72px;
+                padding: 6px;
             }
             .day-holiday-label {
                 display: none;
             }
             .day-leave-text {
                 font-size: 0.55rem;
-                padding: 1px 3px;
+                padding: 2px 4px;
             }
         }
 
@@ -1369,10 +1480,10 @@
             display: flex;
             flex-wrap: wrap;
             gap: 1.25rem;
-            padding: 0.85rem 1.5rem;
-            background: rgba(255, 255, 255, 0.25);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            border-radius: 14px;
+            padding: 1rem 1.5rem;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 18px;
             justify-content: center;
             align-items: center;
             margin-top: 1rem;
@@ -1404,6 +1515,417 @@
             background: var(--dot-color);
             box-shadow: 0 0 6px var(--dot-color);
             display: inline-block;
+        }
+
+        /* History Filters Style */
+        .history-filters {
+            display: flex;
+            gap: 0.35rem;
+            margin-bottom: 0.85rem;
+            flex-wrap: wrap;
+        }
+        .filter-pill {
+            font-size: 0.72rem;
+            padding: 4px 10px;
+            border-radius: 8px;
+            background: rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            cursor: pointer;
+            font-weight: 700;
+            transition: all var(--transition-speed) ease;
+        }
+        [data-theme="dark"] .filter-pill {
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .filter-pill:hover {
+            color: var(--text-main);
+            background: var(--bg-card-hover);
+        }
+        .filter-pill.active {
+            background: var(--color-rtt);
+            color: #ffffff;
+            border-color: var(--color-rtt);
+            box-shadow: 0 2px 8px rgba(99, 102, 241, 0.25);
+        }
+
+        /* Optimizer Bento Card Style */
+        .bridge-item {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 14px;
+            padding: 0.75rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: transform var(--transition-speed), background-color var(--transition-speed);
+        }
+        [data-theme="dark"] .bridge-item {
+            background: rgba(255, 255, 255, 0.015);
+            border-color: rgba(255, 255, 255, 0.03);
+        }
+        .bridge-item:hover {
+            transform: translateX(4px);
+            background: rgba(255, 255, 255, 0.35);
+        }
+        [data-theme="dark"] .bridge-item:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .bridge-badge {
+            font-size: 0.65rem;
+            font-weight: 800;
+            padding: 2px 6px;
+            border-radius: 6px;
+            text-transform: uppercase;
+        }
+        .bridge-badge.pont {
+            background: rgba(245, 158, 11, 0.08);
+            color: #f59e0b;
+            border: 1px solid rgba(245, 158, 11, 0.15);
+        }
+        .bridge-badge.weekend {
+            background: rgba(16, 185, 129, 0.08);
+            color: #10b981;
+            border: 1px solid rgba(16, 185, 129, 0.15);
+        }
+
+        /* Statistics Layout Style */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .stats-bento-card {
+            padding: 1.5rem;
+        }
+        .stats-bento-card-title {
+            font-size: 1rem;
+            font-weight: 800;
+            margin-bottom: 1.25rem;
+            color: var(--text-main);
+            letter-spacing: -0.2px;
+        }
+        /* CSS Bar Charts style */
+        .chart-bar-container {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+        .chart-bar-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .chart-bar-label {
+            width: 150px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .chart-bar-track {
+            flex-grow: 1;
+            height: 12px;
+            background: rgba(0, 0, 0, 0.03);
+            border-radius: 6px;
+            overflow: hidden;
+            position: relative;
+        }
+        [data-theme="dark"] .chart-bar-track {
+            background: rgba(255, 255, 255, 0.03);
+        }
+        .chart-bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            width: 0;
+            transition: width 1s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .chart-bar-value {
+            width: 45px;
+            text-align: right;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: var(--text-main);
+        }
+        /* Vertical Histogram chart style */
+        .histo-container {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            height: 160px;
+            padding-top: 1rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        [data-theme="dark"] .histo-container {
+            border-bottom-color: rgba(255, 255, 255, 0.05);
+        }
+        .histo-column {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 100%;
+            justify-content: flex-end;
+            gap: 0.35rem;
+        }
+        .histo-bar-wrapper {
+            width: 16px;
+            height: 120px;
+            background: rgba(0, 0, 0, 0.02);
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-end;
+            position: relative;
+        }
+        [data-theme="dark"] .histo-bar-wrapper {
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .histo-bar {
+            width: 100%;
+            height: 0;
+            background: var(--color-rtt);
+            border-radius: 8px;
+            transition: height 1s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+        }
+        .histo-bar:hover::after {
+            content: attr(data-val) " j";
+            position: absolute;
+            top: -24px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--text-main);
+            color: var(--bg-page);
+            font-size: 0.65rem;
+            font-weight: 800;
+            padding: 2px 6px;
+            border-radius: 4px;
+            white-space: nowrap;
+            z-index: 10;
+        }
+        .histo-label {
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            text-transform: capitalize;
+        }
+        /* Summary Key Indicators stats */
+        .stats-kpis {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        .kpi-card {
+            background: rgba(0, 0, 0, 0.015);
+            border: 1px solid rgba(0, 0, 0, 0.02);
+            border-radius: 16px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        [data-theme="dark"] .kpi-card {
+            background: rgba(255, 255, 255, 0.01);
+            border-color: rgba(255, 255, 255, 0.02);
+        }
+        .kpi-title {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            font-weight: 700;
+        }
+        .kpi-val {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--text-main);
+        }
+        .kpi-sub {
+            font-size: 0.65rem;
+            color: var(--text-dark);
+        }
+
+        /* Expiration Alert Banners Style */
+        .alert-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.85rem 1.25rem;
+            border-radius: 16px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--text-main);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+            transition: all var(--transition-speed) ease;
+        }
+        .alert-banner.info {
+            background: rgba(99, 102, 241, 0.08);
+            border-color: rgba(99, 102, 241, 0.15);
+            color: #6366f1;
+        }
+        [data-theme="dark"] .alert-banner.info {
+            background: rgba(99, 102, 241, 0.15);
+            color: #818cf8;
+        }
+        .alert-banner.warning {
+            background: rgba(245, 158, 11, 0.08);
+            border-color: rgba(245, 158, 11, 0.15);
+            color: #d97706;
+        }
+        [data-theme="dark"] .alert-banner.warning {
+            background: rgba(245, 158, 11, 0.15);
+            color: #fbbf24;
+        }
+        .alert-banner.danger {
+            background: rgba(244, 63, 94, 0.08);
+            border-color: rgba(244, 63, 94, 0.15);
+            color: #e11d48;
+            animation: pulse-alert 2s infinite;
+        }
+        [data-theme="dark"] .alert-banner.danger {
+            background: rgba(244, 63, 94, 0.15);
+            color: #fb7185;
+        }
+        @keyframes pulse-alert {
+            0% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.2); }
+            70% { box-shadow: 0 0 0 6px rgba(244, 63, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0); }
+        }
+        .alert-close {
+            background: transparent;
+            border: none;
+            font-size: 1.25rem;
+            cursor: pointer;
+            color: currentColor;
+            opacity: 0.6;
+            line-height: 1;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .alert-close:hover {
+            opacity: 1;
+        }
+
+        /* ===== SANDBOX MODE ===== */
+        .sandbox-banner {
+            display: none;
+            grid-column: 1 / -1;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.7rem 1.25rem;
+            border-radius: 14px;
+            background: linear-gradient(135deg, rgba(99,102,241,0.12), rgba(168,85,247,0.10));
+            border: 1.5px dashed rgba(99,102,241,0.45);
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #6366f1;
+            margin-bottom: 0.5rem;
+            animation: pulse-sandbox 3s ease-in-out infinite;
+        }
+        [data-theme="dark"] .sandbox-banner {
+            background: linear-gradient(135deg, rgba(99,102,241,0.20), rgba(168,85,247,0.16));
+            border-color: rgba(129,140,248,0.45);
+            color: #818cf8;
+        }
+        .sandbox-banner.active { display: flex; }
+        @keyframes pulse-sandbox {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(99,102,241,0.15); }
+            50% { box-shadow: 0 0 0 8px rgba(99,102,241,0); }
+        }
+        .sandbox-banner-actions {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        .sandbox-apply-btn {
+            background: #6366f1;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 0.35rem 0.85rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .sandbox-apply-btn:hover { background: #4f46e5; }
+        .sandbox-discard-btn {
+            background: transparent;
+            color: currentColor;
+            border: 1px solid currentColor;
+            border-radius: 8px;
+            padding: 0.35rem 0.85rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            opacity: 0.7;
+            transition: opacity 0.2s;
+        }
+        .sandbox-discard-btn:hover { opacity: 1; }
+        .btn-sandbox.active {
+            background: linear-gradient(135deg, #a855f7, #ec4899);
+            color: #fff !important;
+            border-color: transparent !important;
+            box-shadow: 0 0 12px rgba(168,85,247,0.4);
+        }
+
+        /* Printing media style sheet */
+        @media print {
+            body {
+                background: #ffffff !important;
+                background-image: none !important;
+                color: #000000 !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            header, .sidebar, .workspace-header, .year-legend-container, .btn, select, id-import, #btn-export, #btn-import, .toast {
+                display: none !important;
+            }
+            .main-container {
+                display: block !important;
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            .workspace {
+                border: none !important;
+                box-shadow: none !important;
+                background: transparent !important;
+                backdrop-filter: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .calendar-wrapper {
+                padding: 0 !important;
+            }
+            .day-cell {
+                min-height: 80px !important;
+                border: 1px solid #e2e8f0 !important;
+                background: #ffffff !important;
+                color: #000000 !important;
+                box-shadow: none !important;
+                transform: none !important;
+            }
+            .day-num {
+                color: #334155 !important;
+            }
+            .day-leave-text {
+                background: #f1f5f9 !important;
+                border: 1px solid #cbd5e1 !important;
+                color: #0f172a !important;
+                box-shadow: none !important;
+            }
+            .day-holiday-label {
+                background: #fdf2f8 !important;
+                border: 1px solid #fbcfe8 !important;
+                color: #db2777 !important;
+            }
         }
     </style>
 </head>
@@ -1461,6 +1983,22 @@
             </button>
             <input type="file" id="import-file" style="display:none;" accept=".json" onchange="importData(event)">
 
+            <button class="btn btn-sandbox" id="btn-sandbox" onclick="toggleSandboxMode()" title="Simulateur : testez des absences sans modifier vos données réelles">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"></path>
+                </svg>
+                Simulateur Abs
+            </button>
+
+            <button class="btn" onclick="printCalendar()" id="btn-print" title="Imprimer ou enregistrer le calendrier en PDF">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                    <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+                Imprimer
+            </button>
+
             <!-- Dynamic Theme Toggle Switch -->
             <button class="btn-theme-toggle" onclick="toggleTheme()" id="theme-toggle-btn" title="Changer de thème">
                 <!-- Sun Icon (shown in dark theme) -->
@@ -1486,6 +2024,23 @@
     <!-- MAIN APP GRID -->
     <main class="main-container">
         
+        <!-- Alert banners container (spanning full width) -->
+        <!-- Sandbox mode banner -->
+        <div id="sandbox-banner" class="sandbox-banner">
+            <div style="display:flex; align-items:center; gap:0.65rem;">
+                <span style="font-size:1.1rem;">🧪</span>
+                <span><strong>Mode Bac à sable actif</strong> — Vos simulations ne sont PAS sauvegardées. Posez des congés virtuels pour tester votre planning !</span>
+            </div>
+            <div class="sandbox-banner-actions">
+                <button class="sandbox-apply-btn" onclick="applySandboxToReal()">✔ Appliquer réellement</button>
+                <button class="sandbox-discard-btn" onclick="discardSandbox()">✕ Annuler</button>
+            </div>
+        </div>
+
+        <div id="alert-banner-area" style="grid-column: 1 / -1; display: none; flex-direction: column; gap: 0.75rem; margin-bottom: 0.5rem;">
+            <!-- Filled dynamically in JS -->
+        </div>
+
         <!-- SIDEBAR -->
         <section class="sidebar">
             
@@ -1631,6 +2186,12 @@
             <!-- History Timeline -->
             <div class="glass-card sidebar-section">
                 <div class="sidebar-section-title">Historique des Absences</div>
+                <div class="history-filters">
+                    <span class="filter-pill active" onclick="filterHistory('all')" id="filter-all">Tout</span>
+                    <span class="filter-pill" onclick="filterHistory('CP')" id="filter-cp">CP</span>
+                    <span class="filter-pill" onclick="filterHistory('RTT')" id="filter-rtt">RTT</span>
+                    <span class="filter-pill" onclick="filterHistory('other')" id="filter-other">Autres</span>
+                </div>
                 <div class="timeline-section">
                     <div class="timeline-list" id="timeline-list">
                         <!-- Filled by JS -->
@@ -1663,6 +2224,22 @@
                             <rect x="3" y="16" width="7" height="5"></rect>
                         </svg>
                         Vue Annuelle
+                    </button>
+                    <button class="view-tab" id="tab-optimizer" onclick="switchView('optimizer')">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A5 5 0 0 0 8 8c0 1 .3 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path>
+                            <line x1="9" y1="18" x2="15" y2="18"></line>
+                            <line x1="10" y1="22" x2="14" y2="22"></line>
+                        </svg>
+                        Optimiseur
+                    </button>
+                    <button class="view-tab" id="tab-stats" onclick="switchView('stats')">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                        Statistiques
                     </button>
                 </div>
 
@@ -1740,6 +2317,79 @@
             <!-- CALENDAR GRID CONTAINER (YEARLY VIEW) -->
             <div class="year-grid" id="year-view-container" style="display:none;">
                 <!-- Rendered by JS -->
+            </div>
+
+            <!-- OPTIMIZER CONTAINER -->
+            <div class="stats-wrapper" id="optimizer-view-container" style="display:none; padding: 1.5rem 1.5rem 2rem 1.5rem;">
+                <div style="margin-bottom:1.5rem;">
+                    <h3 style="font-size:1.25rem; font-weight:800; color:var(--text-main); margin-bottom:0.25rem;">💡 Optimiseur de Congés & Ponts</h3>
+                    <p style="font-size:0.8rem; color:var(--text-muted);">Visualisez toutes les opportunités de la campagne (d'août à juillet) pour maximiser vos périodes de repos.</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <!-- Column 1: Jours de Pont à Poser -->
+                    <div class="glass-card stats-bento-card">
+                        <h4 class="stats-bento-card-title" style="color:var(--color-cp); display:flex; align-items:center; gap:0.5rem; margin-bottom: 1.25rem;">
+                            <span>🎯 Ponts Optimisés (Jours à poser)</span>
+                        </h4>
+                        <div id="full-optimizer-bridges" style="display:flex; flex-direction:column; gap:0.85rem;">
+                            <!-- Filled by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Week-ends Prolongés -->
+                    <div class="glass-card stats-bento-card">
+                        <h4 class="stats-bento-card-title" style="color:var(--color-rtt); display:flex; align-items:center; gap:0.5rem; margin-bottom: 1.25rem;">
+                            <span>🎉 Week-ends Prolongés (Sans poser de jour)</span>
+                        </h4>
+                        <div id="full-optimizer-weekends" style="display:flex; flex-direction:column; gap:0.85rem;">
+                            <!-- Filled by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STATS CONTAINER -->
+            <div class="stats-wrapper" id="stats-view-container" style="display:none; padding: 1.5rem 1.5rem 2rem 1.5rem;">
+                <div class="stats-grid">
+                    
+                    <!-- Chart Bento Card: Repartition of taken leaves -->
+                    <div class="glass-card stats-bento-card">
+                        <h4 class="stats-bento-card-title">📊 Répartition des Absences</h4>
+                        <div class="chart-bar-container" id="stats-repart-chart">
+                            <!-- Filled by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Chart Bento Card: Monthly histogram -->
+                    <div class="glass-card stats-bento-card">
+                        <h4 class="stats-bento-card-title">📅 Jours pris par Mois</h4>
+                        <div class="histo-container" id="stats-months-chart">
+                            <!-- Filled by JS -->
+                        </div>
+                    </div>
+
+                    <!-- KPI Bento Card: key stats -->
+                    <div class="glass-card stats-bento-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+                        <h4 class="stats-bento-card-title">💡 Indicateurs Clés</h4>
+                        <div class="stats-kpis">
+                            <div class="kpi-card">
+                                <span class="kpi-title">Total Pris</span>
+                                <span class="kpi-val" id="stats-kpi-total">0 j</span>
+                                <span class="kpi-sub">toutes catégories</span>
+                            </div>
+                            <div class="kpi-card">
+                                <span class="kpi-title">Taux Consom.</span>
+                                <span class="kpi-val" id="stats-kpi-ratio">0 %</span>
+                                <span class="kpi-sub" id="stats-kpi-ratio-sub">sur les droits RTT + CP</span>
+                            </div>
+                        </div>
+                        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:1rem; line-height:1.4;">
+                            * Les statistiques prennent en compte les congés planifiés (si activés) et validés de la campagne sélectionnée.
+                        </div>
+                    </div>
+
+                </div>
             </div>
 
         </section>
@@ -1909,7 +2559,10 @@
             currentMonth: new Date(2026, 5, 1), // June 2026 (Campaign 2026 starts June 2026)
             currentView: "month",
             includePlanned: true,
-            theme: "light" // "light" or "dark"
+            theme: "light", // "light" or "dark"
+            historyFilter: "all",
+            sandboxMode: false,       // Mode bac à sable
+            sandboxLeaves: []         // Copies + nouvelles absences simulées
         };
 
         const LEAVE_TYPES = {
@@ -2144,7 +2797,8 @@
         function checkLeaveOverlap(newLeave) {
             const existingDays = {};
             
-            state.leaves.forEach(leave => {
+            const leavesToCheck = state.sandboxMode ? state.sandboxLeaves : state.leaves;
+            leavesToCheck.forEach(leave => {
                 if (leave.id === newLeave.id) return;
                 
                 const days = getLeaveDays(leave);
@@ -2200,7 +2854,8 @@
             let exceptionnelPris = 0;
             let sansSoldePris = 0;
             
-            state.leaves.forEach(leave => {
+            const leavesToCount = state.sandboxMode ? state.sandboxLeaves : state.leaves;
+            leavesToCount.forEach(leave => {
                 const days = getLeaveDays(leave);
                 
                 days.forEach(day => {
@@ -2339,6 +2994,11 @@
             document.getElementById("rtt-ring").style.strokeDashoffset = calculateOffset(data.rtt.restant, data.rtt.acquis);
 
             updateTimelineList();
+            calculateBridges();
+            updateExpirationAlerts();
+            if (state.currentView === "stats") {
+                renderStatsView();
+            }
         }
 
         function updateTimelineList() {
@@ -2364,14 +3024,26 @@
                 });
             });
 
-            campaignLeaves.sort((a, b) => b.startDate.localeCompare(a.startDate));
+            // Filter history list based on active pill
+            let filteredLeaves = campaignLeaves;
+            if (state.historyFilter !== "all") {
+                if (state.historyFilter === "CP") {
+                    filteredLeaves = campaignLeaves.filter(l => l.type === "cp" || l.type === "cp_prev");
+                } else if (state.historyFilter === "RTT") {
+                    filteredLeaves = campaignLeaves.filter(l => l.type === "rtt");
+                } else if (state.historyFilter === "other") {
+                    filteredLeaves = campaignLeaves.filter(l => l.type !== "cp" && l.type !== "cp_prev" && l.type !== "rtt");
+                }
+            }
 
-            if (campaignLeaves.length === 0) {
-                listEl.innerHTML = `<div style="text-align:center; padding:1.5rem; color:var(--text-muted); font-size:0.85rem; opacity: 0.8;">Aucune absence sur cette période.</div>`;
+            filteredLeaves.sort((a, b) => b.startDate.localeCompare(a.startDate));
+
+            if (filteredLeaves.length === 0) {
+                listEl.innerHTML = `<div style="text-align:center; padding:1.5rem; color:var(--text-muted); font-size:0.85rem; opacity: 0.8;">Aucune absence trouvée.</div>`;
                 return;
             }
 
-            campaignLeaves.forEach(leave => {
+            filteredLeaves.forEach(leave => {
                 const days = getLeaveDays(leave);
                 const actualDaysCount = days.reduce((acc, curr) => acc + curr.duration, 0);
                 
@@ -2407,6 +3079,435 @@
                 `;
                 listEl.appendChild(item);
             });
+        }
+
+        // --- 6.1. HISTORY FILTER & WIDGET LOGIC ---
+
+        function filterHistory(filterType) {
+            state.historyFilter = filterType;
+            
+            document.getElementById("filter-all").classList.toggle("active", filterType === "all");
+            document.getElementById("filter-cp").classList.toggle("active", filterType === "CP");
+            document.getElementById("filter-rtt").classList.toggle("active", filterType === "RTT");
+            document.getElementById("filter-other").classList.toggle("active", filterType === "other");
+            
+            updateTimelineList();
+        }
+
+        // --- 6.2. SANDBOX MODE ---
+
+        function toggleSandboxMode() {
+            state.sandboxMode = !state.sandboxMode;
+            const btn = document.getElementById("btn-sandbox");
+            const banner = document.getElementById("sandbox-banner");
+
+            if (state.sandboxMode) {
+                // Copy all real leaves into sandbox (as clones with same IDs)
+                state.sandboxLeaves = JSON.parse(JSON.stringify(state.leaves));
+                btn.classList.add("active");
+                banner.classList.add("active");
+                showToast("🧪 Mode Bac à sable activé ! Simulez librement vos congés.", "info");
+            } else {
+                discardSandbox(true); // silent = true (no extra toast)
+                return;
+            }
+            updateDashboardUI();
+            if (state.currentView === "month") renderMonthView();
+            else renderYearView();
+        }
+
+        function discardSandbox(silent = false) {
+            state.sandboxMode = false;
+            state.sandboxLeaves = [];
+            const btn = document.getElementById("btn-sandbox");
+            const banner = document.getElementById("sandbox-banner");
+            btn.classList.remove("active");
+            banner.classList.remove("active");
+            if (!silent) showToast("Simulation annulée. Vos vraies données sont intactes.", "success");
+            updateDashboardUI();
+            if (state.currentView === "month") renderMonthView();
+            else renderYearView();
+        }
+
+        function applySandboxToReal() {
+            if (!state.sandboxMode) return;
+            const newLeaves = state.sandboxLeaves.filter(sl => sl.status === "draft");
+            if (newLeaves.length === 0) {
+                showToast("Aucune absence simulée à appliquer.", "info");
+                discardSandbox();
+                return;
+            }
+            if (!confirm(`Voulez-vous vraiment ajouter ${newLeaves.length} absence(s) simulée(s) à votre planning réel ?`)) return;
+            
+            newLeaves.forEach(sl => {
+                sl.status = "planified"; // Convert from draft to real planned
+                state.leaves.push(sl);
+            });
+            saveStateToLocalStorage();
+            discardSandbox(true);
+            showToast(`✔ ${newLeaves.length} absence(s) ajoutée(s) à votre planning !`, "success");
+        }
+
+        function getSandboxLeavesMap(year, month) {
+            // Returns a combined leaves map (real leaves + draft sandbox leaves)
+            const map = {};
+            const allLeaves = state.sandboxMode
+                ? state.sandboxLeaves
+                : state.leaves;
+            allLeaves.forEach(leave => {
+                const days = getLeaveDays(leave);
+                days.forEach(day => {
+                    const dayDate = new Date(day.dateStr);
+                    if (dayDate.getFullYear() === year && dayDate.getMonth() === month) {
+                        if (!map[day.dateStr]) map[day.dateStr] = [];
+                        map[day.dateStr].push(day);
+                    }
+                });
+            });
+            return map;
+        }
+
+        function updateExpirationAlerts() {
+            const container = document.getElementById("alert-banner-area");
+            if (!container) return;
+            
+            container.innerHTML = "";
+            container.style.display = "none";
+
+            const data = calculateBalances(state.currentCampaign);
+            const activeYear = parseInt(state.currentCampaign);
+            const today = new Date();
+
+            // deadlines:
+            // CP N-1 expires May 31st of activeYear + 1
+            // RTT expires June 30th of activeYear + 1
+            const cpPrevDeadline = new Date(activeYear + 1, 4, 31); // 31 May
+            const rttDeadline = new Date(activeYear + 1, 5, 30); // 30 June
+
+            const alerts = [];
+
+            // CP N-1 Alert
+            if (data.cpPrev.restant > 0) {
+                const diffTime = cpPrevDeadline - today;
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                
+                let type = "info";
+                let icon = "💡";
+                let textPrefix = "";
+                
+                if (diffDays <= 30) {
+                    type = "danger";
+                    icon = "⚠️";
+                    textPrefix = "<strong>Date limite proche !</strong> ";
+                } else if (diffDays <= 90) {
+                    type = "warning";
+                    icon = "⚡";
+                    textPrefix = "<strong>Rappel :</strong> ";
+                }
+
+                if (diffDays > 0) {
+                    alerts.push({
+                        type: type,
+                        icon: icon,
+                        text: `${textPrefix}Il vous reste <strong>${data.cpPrev.restant.toFixed(2)} jours</strong> de CP (N-1) à solder avant le <strong>31 mai ${activeYear + 1}</strong> (${diffDays} j. restants).`
+                    });
+                } else {
+                    alerts.push({
+                        type: "danger",
+                        icon: "🚫",
+                        text: `La période de prise pour les <strong>${data.cpPrev.restant.toFixed(2)} jours</strong> de CP (N-1) a expiré le 31 mai ${activeYear + 1}.`
+                    });
+                }
+            }
+
+            // RTT Alert
+            if (data.rtt.restant > 0) {
+                const diffTime = rttDeadline - today;
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                
+                let type = "info";
+                let icon = "💡";
+                let textPrefix = "";
+                
+                if (diffDays <= 30) {
+                    type = "danger";
+                    icon = "⚠️";
+                    textPrefix = "<strong>Date limite proche !</strong> ";
+                } else if (diffDays <= 90) {
+                    type = "warning";
+                    icon = "⚡";
+                    textPrefix = "<strong>Rappel :</strong> ";
+                }
+
+                if (diffDays > 0) {
+                    alerts.push({
+                        type: type,
+                        icon: icon,
+                        text: `${textPrefix}Il vous reste <strong>${data.rtt.restant.toFixed(2)} jours</strong> de RTT à solder avant le <strong>30 juin ${activeYear + 1}</strong> (${diffDays} j. restants).`
+                    });
+                } else {
+                    alerts.push({
+                        type: "danger",
+                        icon: "🚫",
+                        text: `La période de prise pour les <strong>${data.rtt.restant.toFixed(2)} jours</strong> de RTT a expiré le 30 juin ${activeYear + 1}.`
+                    });
+                }
+            }
+
+            if (alerts.length > 0) {
+                container.style.display = "flex";
+                alerts.forEach(alert => {
+                    const el = document.createElement("div");
+                    el.className = `alert-banner ${alert.type}`;
+                    el.innerHTML = `
+                        <div style="display:flex; align-items:center; gap:0.65rem; line-height: 1.4;">
+                            <span style="font-size:1.15rem;">${alert.icon}</span>
+                            <span>${alert.text}</span>
+                        </div>
+                        <button class="alert-close" onclick="this.parentElement.style.display='none'">×</button>
+                    `;
+                    container.appendChild(el);
+                });
+            }
+        }
+
+        function getCampaignHolidays(activeYear) {
+            const h1 = getFrenchPublicHolidays(activeYear);
+            const h2 = getFrenchPublicHolidays(activeYear + 1);
+            
+            const merged = {};
+            for (let dateStr in h1) {
+                const parts = dateStr.split("-");
+                const month = parseInt(parts[1]);
+                if (month >= 8) { // Août-Déc
+                    merged[dateStr] = h1[dateStr];
+                }
+            }
+            for (let dateStr in h2) {
+                const parts = dateStr.split("-");
+                const month = parseInt(parts[1]);
+                if (month <= 7) { // Jan-Juil
+                    merged[dateStr] = h2[dateStr];
+                }
+            }
+            return merged;
+        }
+
+        function calculateBridges() {
+            const bridgesEl = document.getElementById("full-optimizer-bridges");
+            const weekendsEl = document.getElementById("full-optimizer-weekends");
+            if (!bridgesEl || !weekendsEl) return;
+            
+            bridgesEl.innerHTML = "";
+            weekendsEl.innerHTML = "";
+            
+            const activeYear = parseInt(state.currentCampaign);
+            const campaignHolidays = getCampaignHolidays(activeYear);
+            const suggestions = [];
+
+            for (let dateStr in campaignHolidays) {
+                const name = campaignHolidays[dateStr];
+                const parts = dateStr.split("-");
+                const d = new Date(parseInt(parts[0]), parseInt(parts[1]) - 1, parseInt(parts[2]));
+                const dayOfWeek = d.getDay(); // 0 = Dim, 1 = Lun, 2 = Mar, 3 = Mer, 4 = Jeu, 5 = Ven, 6 = Sam
+
+                // If Thursday, suggest Friday
+                if (dayOfWeek === 4) {
+                    const nextDay = new Date(d);
+                    nextDay.setDate(d.getDate() + 1);
+                    const bridgeDate = formatDateISO(nextDay);
+                    
+                    const isAlreadyTaken = state.leaves.some(l => {
+                        const days = getLeaveDays(l);
+                        return days.some(day => day.dateStr === bridgeDate);
+                    });
+
+                    if (!isAlreadyTaken) {
+                        suggestions.push({
+                            type: "pont",
+                            title: `Pont de l'${name}`,
+                            desc: `Posez le <strong>vendredi ${formatDateFrench(bridgeDate)}</strong>`,
+                            gain: "4 jours de repos consécutifs en posant 1 jour",
+                            date: bridgeDate
+                        });
+                    }
+                }
+                
+                // If Tuesday, suggest Monday
+                if (dayOfWeek === 2) {
+                    const prevDay = new Date(d);
+                    prevDay.setDate(d.getDate() - 1);
+                    const bridgeDate = formatDateISO(prevDay);
+                    
+                    const isAlreadyTaken = state.leaves.some(l => {
+                        const days = getLeaveDays(l);
+                        return days.some(day => day.dateStr === bridgeDate);
+                    });
+
+                    if (!isAlreadyTaken) {
+                        suggestions.push({
+                            type: "pont",
+                            title: `Pont de l'${name}`,
+                            desc: `Posez le <strong>lundi ${formatDateFrench(bridgeDate)}</strong>`,
+                            gain: "4 jours de repos consécutifs en posant 1 jour",
+                            date: bridgeDate
+                        });
+                    }
+                }
+
+                // If Monday or Friday, long weekend
+                if (dayOfWeek === 1 || dayOfWeek === 5) {
+                    suggestions.push({
+                        type: "weekend",
+                        title: `Week-end prolongé : ${name}`,
+                        desc: `Férié le <strong>${dayOfWeek === 1 ? 'lundi' : 'vendredi'} ${formatDateFrench(dateStr)}</strong>`,
+                        gain: "3 jours de repos consécutifs sans poser de jour !",
+                        date: dateStr
+                    });
+                }
+            }
+
+            suggestions.sort((a, b) => a.date.localeCompare(b.date));
+
+            const ponts = suggestions.filter(s => s.type === "pont");
+            const weekends = suggestions.filter(s => s.type === "weekend");
+
+            // Render Ponts
+            if (ponts.length === 0) {
+                bridgesEl.innerHTML = `<div style="font-size:0.8rem; color:var(--text-muted); opacity: 0.8; text-align:center; padding:1.5rem 0;">Aucun pont restant à optimiser.</div>`;
+            } else {
+                ponts.forEach(s => {
+                    const item = document.createElement("div");
+                    item.className = "bridge-item";
+                    item.innerHTML = `
+                        <div style="display:flex; flex-direction:column; gap:2px;">
+                            <span style="font-size:0.85rem; font-weight:800; color:var(--text-main);">${s.title}</span>
+                            <span style="font-size:0.75rem; color:var(--text-muted);">${s.desc}</span>
+                            <span style="font-size:0.7rem; color:var(--color-cp); font-weight:700;">➔ ${s.gain}</span>
+                        </div>
+                        <span class="bridge-badge pont">Pont</span>
+                    `;
+                    bridgesEl.appendChild(item);
+                });
+            }
+
+            // Render Weekends
+            if (weekends.length === 0) {
+                weekendsEl.innerHTML = `<div style="font-size:0.8rem; color:var(--text-muted); opacity: 0.8; text-align:center; padding:1.5rem 0;">Aucun week-end prolongé sur cette période.</div>`;
+            } else {
+                weekends.forEach(s => {
+                    const item = document.createElement("div");
+                    item.className = "bridge-item";
+                    item.innerHTML = `
+                        <div style="display:flex; flex-direction:column; gap:2px;">
+                            <span style="font-size:0.85rem; font-weight:800; color:var(--text-main);">${s.title}</span>
+                            <span style="font-size:0.75rem; color:var(--text-muted);">${s.desc}</span>
+                            <span style="font-size:0.7rem; color:var(--color-rtt); font-weight:700;">➔ ${s.gain}</span>
+                        </div>
+                        <span class="bridge-badge weekend">Offert</span>
+                    `;
+                    weekendsEl.appendChild(item);
+                });
+            }
+        }
+
+        function renderStatsView() {
+            const data = calculateBalances(state.currentCampaign);
+            const activeYear = parseInt(state.currentCampaign);
+            
+            const totalPris = data.cp.prisTotal + data.cpPrev.prisTotal + data.rtt.prisTotal + data.recup.prisTotal + data.maladie + data.exceptionnel + data.sansSolde;
+            const totalAcquisCP_RTT = data.cp.acquis + data.cpPrev.acquis + data.rtt.acquis;
+            const totalPrisCP_RTT = data.cp.prisTotal + data.cpPrev.prisTotal + data.rtt.prisTotal;
+            const ratio = totalAcquisCP_RTT > 0 ? (totalPrisCP_RTT / totalAcquisCP_RTT * 100) : 0;
+            
+            document.getElementById("stats-kpi-total").innerText = `${totalPris.toFixed(2)} j`;
+            document.getElementById("stats-kpi-ratio").innerText = `${ratio.toFixed(1)} %`;
+            document.getElementById("stats-kpi-ratio-sub").innerText = `sur ${totalAcquisCP_RTT.toFixed(1)} j acquis (CP+RTT)`;
+
+            const chartContainer = document.getElementById("stats-repart-chart");
+            chartContainer.innerHTML = "";
+            
+            const categories = [
+                { label: "Congés Payés N", pris: data.cp.prisTotal, acquis: data.cp.acquis, color: "var(--color-cp)" },
+                { label: "Congés Payés N-1", pris: data.cpPrev.prisTotal, acquis: data.cpPrev.acquis, color: "var(--color-cp-prev)", hide: (activeYear === 2025) },
+                { label: "RTT", pris: data.rtt.prisTotal, acquis: data.rtt.acquis, color: "var(--color-rtt)" },
+                { label: "Récupérations", pris: data.recup.prisTotal, acquis: data.recup.acquis, color: "var(--color-recup)" },
+                { label: "Autres Absences", pris: (data.maladie + data.exceptionnel + data.sansSolde), acquis: null, color: "var(--color-sans-solde)" }
+            ];
+
+            categories.forEach(cat => {
+                if (cat.hide) return;
+                const pct = cat.acquis ? Math.min(100, (cat.pris / cat.acquis) * 100) : 100;
+                const valLabel = cat.acquis ? `${cat.pris.toFixed(1)} / ${cat.acquis.toFixed(1)} j` : `${cat.pris.toFixed(1)} j`;
+                
+                const row = document.createElement("div");
+                row.className = "chart-bar-row";
+                row.innerHTML = `
+                    <span class="chart-bar-label">${cat.label}</span>
+                    <div class="chart-bar-track">
+                        <div class="chart-bar-fill" style="width: ${pct}%; background-color: ${cat.color};"></div>
+                    </div>
+                    <span class="chart-bar-value">${valLabel}</span>
+                `;
+                chartContainer.appendChild(row);
+            });
+
+            // Render monthly history chart
+            const histogramContainer = document.getElementById("stats-months-chart");
+            histogramContainer.innerHTML = "";
+            
+            const campaignMonths = [
+                { month: 5, yearOffset: 0, label: "juin" },
+                { month: 6, yearOffset: 0, label: "juil" },
+                { month: 7, yearOffset: 0, label: "août" },
+                { month: 8, yearOffset: 0, label: "sept" },
+                { month: 9, yearOffset: 0, label: "oct" },
+                { month: 10, yearOffset: 0, label: "nov" },
+                { month: 11, yearOffset: 0, label: "déc" },
+                { month: 0, yearOffset: 1, label: "janv" },
+                { month: 1, yearOffset: 1, label: "févr" },
+                { month: 2, yearOffset: 1, label: "mars" },
+                { month: 3, yearOffset: 1, label: "avril" },
+                { month: 4, yearOffset: 1, label: "mai" }
+            ];
+
+            const counts = Array(12).fill(0);
+            
+            state.leaves.forEach(leave => {
+                if (leave.status === "planifie" && !state.includePlanned) return;
+                const days = getLeaveDays(leave);
+                days.forEach(day => {
+                    const d = new Date(day.dateStr);
+                    const m = d.getMonth();
+                    const y = d.getFullYear();
+                    
+                    const index = campaignMonths.findIndex(cm => cm.month === m && (activeYear + cm.yearOffset) === y);
+                    if (index !== -1) {
+                        counts[index] += day.duration;
+                    }
+                });
+            });
+
+            const maxCount = Math.max(1, ...counts);
+
+            campaignMonths.forEach((cm, idx) => {
+                const count = counts[idx];
+                const pctHeight = (count / maxCount) * 120; // max height is 120px
+                
+                const col = document.createElement("div");
+                col.className = "histo-column";
+                col.innerHTML = `
+                    <div class="histo-bar-wrapper">
+                        <div class="histo-bar" data-val="${count.toFixed(1)}" style="height: ${pctHeight}px; background-color: var(--color-rtt);"></div>
+                    </div>
+                    <span class="histo-label">${cm.label}</span>
+                `;
+                histogramContainer.appendChild(col);
+            });
+        }
+
+        function printCalendar() {
+            window.print();
         }
 
         // --- 7. RENDER CALENDARS (MONTH & YEAR VIEWS) ---
@@ -2445,7 +3546,7 @@
             document.getElementById("calendar-title-label").innerText = `${monthName.charAt(0).toUpperCase() + monthName.slice(1)} ${currentYear}`;
 
             const holidays = getFrenchPublicHolidays(currentYear);
-            const leavesMap = getLeaveDaysMapForMonth(currentYear, currentMonth);
+            const leavesMap = getSandboxLeavesMap(currentYear, currentMonth);
 
             const firstDay = new Date(currentYear, currentMonth, 1);
             const lastDay = new Date(currentYear, currentMonth + 1, 0);
@@ -2503,6 +3604,8 @@
 
                         if (dl.status === "planified") {
                             bgEl.classList.add("leave-status-planned");
+                        } else if (dl.status === "draft") {
+                            bgEl.classList.add("leave-status-draft");
                         }
 
                         cellHtml += `
@@ -2526,6 +3629,8 @@
 
                             if (morningDl.status === "planified" || afternoonDl.status === "planified") {
                                 bgEl.classList.add("leave-status-planned");
+                            } else if (morningDl.status === "draft" || afternoonDl.status === "draft") {
+                                bgEl.classList.add("leave-status-draft");
                             }
 
                             cellHtml += `
@@ -2544,11 +3649,12 @@
                 if (!isWeekend) {
                     cell.onclick = () => {
                         const dayLeaves = leavesMap[dateStr] || [];
+                        const targetLeaves = state.sandboxMode ? state.sandboxLeaves : state.leaves;
                         if (dayLeaves.length > 0) {
-                            const originalLeave = state.leaves.find(l => l.id === dayLeaves[0].leaveId);
+                            const originalLeave = targetLeaves.find(l => l.id === dayLeaves[0].leaveId);
                             openLeaveModal(originalLeave);
                         } else {
-                            openLeaveModal({ startDate: dateStr, endDate: dateStr, startHalf: "full", endHalf: "full", type: "cp", status: "planified", comment: "" });
+                            openLeaveModal({ startDate: dateStr, endDate: dateStr, startHalf: "full", endHalf: "full", type: "cp", status: state.sandboxMode ? "draft" : "planified", comment: "" });
                         }
                     };
                 }
@@ -2628,7 +3734,7 @@
                     miniDays.appendChild(empty);
                 }
 
-                const monthLeaves = getLeaveDaysMapForMonth(mYear, mMonth);
+                const monthLeaves = getSandboxLeavesMap(mYear, mMonth);
                 const holidays = getFrenchPublicHolidays(mYear);
 
                 for (let d = 1; d <= daysInMonth; d++) {
@@ -2653,6 +3759,9 @@
                         
                         if (dl.status === "planified") {
                             fillNode.style.opacity = "0.5";
+                        } else if (dl.status === "draft") {
+                            fillNode.style.opacity = "0.7";
+                            fillNode.style.border = "1px dashed var(--text-main)";
                         }
                         
                         dayNode.title = `${d} ${mName} : ${cfg.label} (${dl.duration.toFixed(2)} j)`;
@@ -2680,16 +3789,24 @@
             
             document.getElementById("tab-month").classList.toggle("active", viewName === "month");
             document.getElementById("tab-year").classList.toggle("active", viewName === "year");
+            document.getElementById("tab-optimizer").classList.toggle("active", viewName === "optimizer");
+            document.getElementById("tab-stats").classList.toggle("active", viewName === "stats");
             
             document.getElementById("month-view-container").style.display = (viewName === "month") ? "block" : "none";
             document.getElementById("calendar-nav-controls").style.display = (viewName === "month") ? "flex" : "none";
             document.getElementById("year-view-container").style.display = (viewName === "year") ? "grid" : "none";
             document.getElementById("year-legend-area").style.display = (viewName === "year") ? "block" : "none";
+            document.getElementById("optimizer-view-container").style.display = (viewName === "optimizer") ? "block" : "none";
+            document.getElementById("stats-view-container").style.display = (viewName === "stats") ? "block" : "none";
             
             if (viewName === "month") {
                 renderMonthView();
-            } else {
+            } else if (viewName === "year") {
                 renderYearView();
+            } else if (viewName === "optimizer") {
+                calculateBridges();
+            } else {
+                renderStatsView();
             }
         }
 
@@ -2707,8 +3824,12 @@
             
             if (state.currentView === "month") {
                 renderMonthView();
-            } else {
+            } else if (state.currentView === "year") {
                 renderYearView();
+            } else if (state.currentView === "optimizer") {
+                calculateBridges();
+            } else {
+                renderStatsView();
             }
         }
 
@@ -2719,8 +3840,12 @@
             
             if (state.currentView === "month") {
                 renderMonthView();
-            } else {
+            } else if (state.currentView === "year") {
                 renderYearView();
+            } else if (state.currentView === "optimizer") {
+                calculateBridges();
+            } else {
+                renderStatsView();
             }
         }
 
@@ -2885,18 +4010,34 @@
                 return;
             }
 
-            if (leaveId) {
-                const index = state.leaves.findIndex(l => l.id === leaveId);
-                if (index !== -1) {
-                    state.leaves[index] = currentLeaveObj;
-                    showToast("Absence mise à jour avec succès", "success");
+            if (state.sandboxMode) {
+                // In sandbox mode: force status to draft and write to sandboxLeaves
+                currentLeaveObj.status = "draft";
+                if (leaveId) {
+                    const index = state.sandboxLeaves.findIndex(l => l.id === leaveId);
+                    if (index !== -1) {
+                        state.sandboxLeaves[index] = currentLeaveObj;
+                        showToast("🧪 Simulation mise à jour", "info");
+                    }
+                } else {
+                    state.sandboxLeaves.push(currentLeaveObj);
+                    showToast("🧪 Absence simulée ajoutée", "info");
                 }
+                // No localStorage save in sandbox mode
             } else {
-                state.leaves.push(currentLeaveObj);
-                showToast("Absence enregistrée", "success");
+                if (leaveId) {
+                    const index = state.leaves.findIndex(l => l.id === leaveId);
+                    if (index !== -1) {
+                        state.leaves[index] = currentLeaveObj;
+                        showToast("Absence mise à jour avec succès", "success");
+                    }
+                } else {
+                    state.leaves.push(currentLeaveObj);
+                    showToast("Absence enregistrée", "success");
+                }
+                saveStateToLocalStorage();
             }
 
-            saveStateToLocalStorage();
             closeLeaveModal();
             updateDashboardUI();
             
@@ -2911,9 +4052,19 @@
             const leaveId = document.getElementById("leave-id-field").value;
             if (!leaveId) return;
 
-            if (confirm("Voulez-vous vraiment supprimer cette demande d'absence ?")) {
-                state.leaves = state.leaves.filter(l => l.id !== leaveId);
-                saveStateToLocalStorage();
+            const confirmMsg = state.sandboxMode
+                ? "Supprimer cette absence simulée ?"
+                : "Voulez-vous vraiment supprimer cette demande d'absence ?";
+
+            if (confirm(confirmMsg)) {
+                if (state.sandboxMode) {
+                    state.sandboxLeaves = state.sandboxLeaves.filter(l => l.id !== leaveId);
+                    showToast("🧪 Simulation supprimée", "info");
+                } else {
+                    state.leaves = state.leaves.filter(l => l.id !== leaveId);
+                    saveStateToLocalStorage();
+                    showToast("Absence supprimée", "success");
+                }
                 closeLeaveModal();
                 updateDashboardUI();
                 
@@ -2922,7 +4073,6 @@
                 } else {
                     renderYearView();
                 }
-                showToast("Absence supprimée", "success");
             }
         }
 
