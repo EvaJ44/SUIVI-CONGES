@@ -1730,8 +1730,8 @@
                 justify-content: flex-end;
             }
             .day-cell {
-                min-height: 72px;
-                padding: 6px;
+                min-height: 64px;
+                padding: 4px;
             }
             .day-holiday-label {
                 display: none;
@@ -1739,6 +1739,27 @@
             .day-leave-text {
                 font-size: 0.55rem;
                 padding: 2px 4px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .controls-area {
+                justify-content: center;
+                width: 100%;
+            }
+            .controls-area select, .controls-area .btn {
+                flex: 1 1 auto;
+                font-size: 0.82rem;
+                padding: 0.65rem 0.75rem;
+                min-height: 44px;
+            }
+            .main-container {
+                padding: 0 0.5rem;
+                margin-top: 1rem;
+            }
+            .modal-card {
+                width: 95%;
+                padding: 1.25rem;
             }
         }
 
